@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.0.8",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.8/MyMinecraftLauncher.dll",
-    "sha256":  "db1ec04db42cfa385eb54e6c6558ffee435dc1020048d25a5fede9e582db5ccb",
-    "changelog":  "• ป้องกันการใส่ลิงก์ระบบภายใน (GitHub/Supabase) ในช่องเว็บไซต์, Discord และ IP เซิร์ฟเวอร์ทั้งฝั่งรันเชอร์และฐานข้อมูล\n• ปิดการกดปุ่มเว็บไซต์, ปุ่ม Discord และปุ่มคัดลอก IP อัตโนมัติเมื่อยังไม่ได้ตั้งค่าลิงก์",
+    "latest_version":  "2.0.9",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.9/MyMinecraftLauncher.dll",
+    "sha256":  "dec950083019eaa5dd92a878640bea8baae6ff08b1f2a987fe4e1e85ab109bb4",
+    "changelog":  "• ระบบวิเคราะห์เกมเด้งอัตโนมัติ (Smart Crash Analyzer): แสดงชื่อปัญหาและม็อดต้องสงสัย (ภาษาอังกฤษแสดงชื่อปัญหา / ภาษาไทยแสดงชื่อปัญหาพร้อมคำอธิบายและวิธีแก้เบื้องต้น)\n• เพิ่มสวิตช์พับรันเชอร์อัตโนมัติเมื่อเกมเปิด (Auto-Minimize) และเด้งกลับมาเองเมื่อปิดเกมหรือเมื่อเกมเด้ง\n• เพิ่มสวิตช์ปรับจูน JVM (G1GC Low-Lag Flags) ช่วยลดอาการกระตุกขณะเล่น Modpack\n• เพิ่มปุ่มหยุดเกมฉุกเฉิน (Force Stop) ขณะเกมกำลังทำงาน ป้องกันการกดเปิดเกมซ้อนกัน",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T05:01:36.3838711Z"
+    "updated_at":  "2026-12-03T05:22:42.5393708Z"
 }
