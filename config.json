@@ -1,10 +1,5 @@
 {
-    "latest_version":  "2.0.6",
     "min_version":  "2.0.0",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.6/MyMinecraftLauncher.dll",
-    "sha256":  "5f2113e26a46f35f827c3dce264cfab6074fc7fc0e257bd87c3cb7b0b07058f8",
-    "changelog":  "• ย้ายระบบอัปเดตและข่าวสารไปโฮสต์บน GitHub ถาวร (มี Fallback เช็ค GitHub Releases อัตโนมัติ)\n• เพิ่มระบบตรวจความสมบูรณ์ไฟล์อัปเดตด้วย SHA-256 และสำรองไฟล์เดิม (.bak) ป้องกันรันเชอร์เสีย\n• อัปเกรดการดาวน์โหลด Modpack แบบขนาน 6 เธรดพร้อม Retry, ตรวจ SHA-1 และรองรับ Quilt Loader เต็มรูปแบบ\n• แก้บั๊กปุ่มเช็คอัปเดต, บังคับอัปเดตตาม min_version, และระบบจำกัดขนาดไฟล์ Log อัตโนมัติ",
-    "is_mandatory":  false,
     "app_name":  "ALCHEMIST LAUNCHER",
     "app_tag":  "EDITION 2.0",
     "app_icon_url":  "assets/app_icon.png",
@@ -34,5 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "updated_at":  "2026-12-03T04:28:39.5494987Z"
+    "latest_version":  "2.0.7",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.7/MyMinecraftLauncher.dll",
+    "sha256":  "026ccfe00573575249c845bb463bb03789f5da7ba50021cfde6a94299a73530e",
+    "changelog":  "• เชื่อมต่อระบบหลังบ้าน Supabase CMS แบบ Real-time สำหรับจัดการชื่อรันเชอร์ ข่าวสาร แบนเนอร์ โหมดปิดปรับปรุง และประวัติเวอร์ชัน\n• รองรับระบบสำรอง 3 ชั้นอัตโนมัติ (Supabase -\u003e GitHub config.json -\u003e GitHub Releases API) และรูปภาพจาก Supabase Storage",
+    "is_mandatory":  false,
+    "updated_at":  "2026-12-03T04:54:36.9287948Z"
 }
