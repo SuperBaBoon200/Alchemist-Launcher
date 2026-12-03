@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.1.3",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.3/MyMinecraftLauncher.dll",
-    "sha256":  "922a4674e622ef2a2c7be7e495ecdac452022cd5f2956985456f1d8ccce8bd04",
-    "changelog":  "• แก้ขีดเส้นบนหัวปุ่ม UI, Dropdown และช่องกรอกข้อความ (ลบแถบเส้นสะท้อนและ SnapsToDevicePixels บนมุมโค้ง)\n• ปรับตัวอักษรเป็น Ideal + Grayscale Anti-Aliasing ให้ภาษาไทยและอังกฤษเนียนตา ไม่คมจนแตกและไม่เบลอ\n• แก้บั๊กช่องกรอกข้อความ (ขนาดจอความกว้าง/สูง และชื่อผู้เล่น) โดนตัดขอบแนวตั้ง ให้จัดกึ่งกลางชัดเจน 100%",
+    "latest_version":  "2.1.4",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.4/MyMinecraftLauncher.dll",
+    "sha256":  "6e7e84f24fad9d9c13b7f67723fd92a9c21bc56cd0038a0938062e785d06a119",
+    "changelog":  "• นำปุ่ม \"ตรงกับโปรไฟล์นี้\" ออกจากหน้าคลัง Modrinth ให้หน้าจอโล่งและใช้งานง่ายขึ้น\n• ปรับน้ำหนักฟอนต์ปุ่มขนาดเล็กและรายการ Dropdown จาก SemiBold/Bold เป็น Medium เพื่อไม่ให้ฟอนต์ภาษาไทย (Leelawadee UI) บีบหัวอักษรและดูหนาตัน\n• ปรับปุ่มติดตั้ง Modrinth ให้ใช้สีเขียว Emerald (#10B981) ที่อ่านสบายตาเข้าชุดกับปุ่มเริ่มเกม",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T14:12:19.7137026Z"
+    "updated_at":  "2026-12-03T14:18:46.6370132Z"
 }
