@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.1.4",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.4/MyMinecraftLauncher.dll",
-    "sha256":  "6e7e84f24fad9d9c13b7f67723fd92a9c21bc56cd0038a0938062e785d06a119",
-    "changelog":  "• นำปุ่ม \"ตรงกับโปรไฟล์นี้\" ออกจากหน้าคลัง Modrinth ให้หน้าจอโล่งและใช้งานง่ายขึ้น\n• ปรับน้ำหนักฟอนต์ปุ่มขนาดเล็กและรายการ Dropdown จาก SemiBold/Bold เป็น Medium เพื่อไม่ให้ฟอนต์ภาษาไทย (Leelawadee UI) บีบหัวอักษรและดูหนาตัน\n• ปรับปุ่มติดตั้ง Modrinth ให้ใช้สีเขียว Emerald (#10B981) ที่อ่านสบายตาเข้าชุดกับปุ่มเริ่มเกม",
+    "latest_version":  "2.1.5",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.5/MyMinecraftLauncher.dll",
+    "sha256":  "b594053a5ee6e22d15d23adeb4e763ee54c2b2a750d1d5528a12c2648a7854a6",
+    "changelog":  "• ปรับหมวดหมู่ยอดนิยมในหน้าคลัง Modrinth ให้เปลี่ยนตามแต่ละแท็บอัตโนมัติ (Modpacks / Mods / Shaders / Resource Packs) โดยใช้ระบบหมวดหมู่จริงจาก Modrinth API\n• รีเซ็ตหมวดหมู่และคำค้นหาอัตโนมัติเมื่อสลับแท็บ ไม่ให้หมวดของแท็บเดิมค้างข้ามไปแท็บอื่น พร้อมเน้นกรอบสว่างที่หมวดหมู่ที่เลือกอยู่",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T14:18:46.6370132Z"
+    "updated_at":  "2026-12-03T14:24:22.2785148Z"
 }
