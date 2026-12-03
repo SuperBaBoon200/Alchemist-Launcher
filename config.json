@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.1.1",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.1/MyMinecraftLauncher.dll",
-    "sha256":  "389f9087f77fb6cbda81581444fcdc73d63c232debb21e2ba93a6ca72aa3e154",
-    "changelog":  "• อัปเกรดดีไซน์ปุ่มและช่องเลือกทั้งหมดให้มีมิติแบบ 3D Frosted Glass (นูนไล่เฉดแสง-เงา พร้อมเอฟเฟกต์กดยุบและขอบเรืองแสง)\n• ปรับแต่งช่องเลือก Dropdown (ComboBox) และแถบเลื่อน (ScrollBar) ทั้งโปรแกรมเป็นธีมกระจกมืดโค้งมนแทนกรอบเหลี่ยมมาตรฐาน\n• ปรับช่องกรอกข้อความ (TextBox) ให้มีมิติแบบเจาะลึกพร้อมขอบเรืองแสงสีฟ้าเมื่อคลิกพิมพ์",
+    "latest_version":  "2.1.2",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.2/MyMinecraftLauncher.dll",
+    "sha256":  "cde446d0c0662a5f77e460de4a9119c1bb4d07b11efaeea784ed4f83789ecc7c",
+    "changelog":  "• แก้ปัญหาตัวอักษรเบลอทั้งโปรแกรม: แยกเลเยอร์เงาออกจากข้อความทุกปุ่ม/Dropdown/หน้าต่างแจ้งเตือน พร้อมเปิด ClearType \u0026 Display TextFormattingMode ให้คมชัด 100%\n• จัดระบบสีปุ่มใหม่แบบแบ่งหน้าที่ชัดเจนและสบายตา (มองชัดทั้งจอแสงจ้าและห้องมืด): เขียวมรกต (ปุ่มหลัก/แนะนำ), ฟ้าคราม (ค้นหา/คัดลอก/เว็บ), ม่วงอินดิโก้ (เปิดโฟลเดอร์/Discord), ทองอำพัน (ล้างตัวกรอง), แดงกุหลาบอ่อน (ลบ/หยุดเกม)\n• แยกสีแท็บคลัง Modrinth ชัดเจนทั้ง 4 หมวด (Modpacks ฟ้า / Mods เขียวอมฟ้า / Shaders ทองอำพัน / Resource Packs ม่วงอ่อน)",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T13:56:43.4207475Z"
+    "updated_at":  "2026-12-03T14:04:23.1144069Z"
 }
