@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.0.7",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.7/MyMinecraftLauncher.dll",
-    "sha256":  "026ccfe00573575249c845bb463bb03789f5da7ba50021cfde6a94299a73530e",
-    "changelog":  "• เชื่อมต่อระบบหลังบ้าน Supabase CMS แบบ Real-time สำหรับจัดการชื่อรันเชอร์ ข่าวสาร แบนเนอร์ โหมดปิดปรับปรุง และประวัติเวอร์ชัน\n• รองรับระบบสำรอง 3 ชั้นอัตโนมัติ (Supabase -\u003e GitHub config.json -\u003e GitHub Releases API) และรูปภาพจาก Supabase Storage",
+    "latest_version":  "2.0.8",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.8/MyMinecraftLauncher.dll",
+    "sha256":  "db1ec04db42cfa385eb54e6c6558ffee435dc1020048d25a5fede9e582db5ccb",
+    "changelog":  "• ป้องกันการใส่ลิงก์ระบบภายใน (GitHub/Supabase) ในช่องเว็บไซต์, Discord และ IP เซิร์ฟเวอร์ทั้งฝั่งรันเชอร์และฐานข้อมูล\n• ปิดการกดปุ่มเว็บไซต์, ปุ่ม Discord และปุ่มคัดลอก IP อัตโนมัติเมื่อยังไม่ได้ตั้งค่าลิงก์",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T04:54:36.9287948Z"
+    "updated_at":  "2026-12-03T05:01:36.3838711Z"
 }
