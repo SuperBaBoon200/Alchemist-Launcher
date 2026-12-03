@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.1.2",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.2/MyMinecraftLauncher.dll",
-    "sha256":  "cde446d0c0662a5f77e460de4a9119c1bb4d07b11efaeea784ed4f83789ecc7c",
-    "changelog":  "• แก้ปัญหาตัวอักษรเบลอทั้งโปรแกรม: แยกเลเยอร์เงาออกจากข้อความทุกปุ่ม/Dropdown/หน้าต่างแจ้งเตือน พร้อมเปิด ClearType \u0026 Display TextFormattingMode ให้คมชัด 100%\n• จัดระบบสีปุ่มใหม่แบบแบ่งหน้าที่ชัดเจนและสบายตา (มองชัดทั้งจอแสงจ้าและห้องมืด): เขียวมรกต (ปุ่มหลัก/แนะนำ), ฟ้าคราม (ค้นหา/คัดลอก/เว็บ), ม่วงอินดิโก้ (เปิดโฟลเดอร์/Discord), ทองอำพัน (ล้างตัวกรอง), แดงกุหลาบอ่อน (ลบ/หยุดเกม)\n• แยกสีแท็บคลัง Modrinth ชัดเจนทั้ง 4 หมวด (Modpacks ฟ้า / Mods เขียวอมฟ้า / Shaders ทองอำพัน / Resource Packs ม่วงอ่อน)",
+    "latest_version":  "2.1.3",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.3/MyMinecraftLauncher.dll",
+    "sha256":  "922a4674e622ef2a2c7be7e495ecdac452022cd5f2956985456f1d8ccce8bd04",
+    "changelog":  "• แก้ขีดเส้นบนหัวปุ่ม UI, Dropdown และช่องกรอกข้อความ (ลบแถบเส้นสะท้อนและ SnapsToDevicePixels บนมุมโค้ง)\n• ปรับตัวอักษรเป็น Ideal + Grayscale Anti-Aliasing ให้ภาษาไทยและอังกฤษเนียนตา ไม่คมจนแตกและไม่เบลอ\n• แก้บั๊กช่องกรอกข้อความ (ขนาดจอความกว้าง/สูง และชื่อผู้เล่น) โดนตัดขอบแนวตั้ง ให้จัดกึ่งกลางชัดเจน 100%",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T14:04:23.1144069Z"
+    "updated_at":  "2026-12-03T14:12:19.7137026Z"
 }
