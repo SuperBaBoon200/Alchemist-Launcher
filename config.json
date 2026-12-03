@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.1.5",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.5/MyMinecraftLauncher.dll",
-    "sha256":  "b594053a5ee6e22d15d23adeb4e763ee54c2b2a750d1d5528a12c2648a7854a6",
-    "changelog":  "• ปรับหมวดหมู่ยอดนิยมในหน้าคลัง Modrinth ให้เปลี่ยนตามแต่ละแท็บอัตโนมัติ (Modpacks / Mods / Shaders / Resource Packs) โดยใช้ระบบหมวดหมู่จริงจาก Modrinth API\n• รีเซ็ตหมวดหมู่และคำค้นหาอัตโนมัติเมื่อสลับแท็บ ไม่ให้หมวดของแท็บเดิมค้างข้ามไปแท็บอื่น พร้อมเน้นกรอบสว่างที่หมวดหมู่ที่เลือกอยู่",
+    "latest_version":  "2.1.6",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.6/MyMinecraftLauncher.dll",
+    "sha256":  "84cb681a3a9bcb05dded27508927d41713431bbde3de817a32a4a0f31b99d75b",
+    "changelog":  "• เพิ่มปุ่ม \"ซ่อน/แสดงหมวดหมู่\" ที่มุมขวาบนของคลัง Modrinth พร้อมบันทึกค่าอัตโนมัติ (ปิดไว้จะจำค่าตลอดจนกว่าจะกดเปิดเอง และเพิ่มพื้นที่แสดงรายการ Mod ให้สูงขึ้น)\n• เพิ่มระบบ Hover Preview เอาเมาส์ชี้ที่ Mod / Modpack / Shader / Resource Pack เพื่อดูตัวอย่างข้อมูลแบบละเอียด (ภาพปกตัวอย่าง, คำอธิบายเต็ม, ผู้สร้าง, ยอดโหลด/ติดตาม, สถานะ Client/Server, ช่วงเวอร์ชันที่รองรับ และแท็กหมวดหมู่)\n• ออกแบบให้เบาสเปคสุดๆ: ไม่ยิง API เพิ่ม, หน่วงเวลาชี้ 350ms ไม่เด้งวูบวาบ, โหลดภาพปกเฉพาะตอนชี้และจำกัดแคชไว้ไม่เกิน 15 รูป (~5MB)",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T14:24:22.2785148Z"
+    "updated_at":  "2026-12-03T14:36:56.5191651Z"
 }
