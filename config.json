@@ -1,0 +1,38 @@
+{
+    "latest_version":  "2.0.6",
+    "min_version":  "2.0.0",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.6/MyMinecraftLauncher.dll",
+    "sha256":  "5f2113e26a46f35f827c3dce264cfab6074fc7fc0e257bd87c3cb7b0b07058f8",
+    "changelog":  "• ย้ายระบบอัปเดตและข่าวสารไปโฮสต์บน GitHub ถาวร (มี Fallback เช็ค GitHub Releases อัตโนมัติ)\n• เพิ่มระบบตรวจความสมบูรณ์ไฟล์อัปเดตด้วย SHA-256 และสำรองไฟล์เดิม (.bak) ป้องกันรันเชอร์เสีย\n• อัปเกรดการดาวน์โหลด Modpack แบบขนาน 6 เธรดพร้อม Retry, ตรวจ SHA-1 และรองรับ Quilt Loader เต็มรูปแบบ\n• แก้บั๊กปุ่มเช็คอัปเดต, บังคับอัปเดตตาม min_version, และระบบจำกัดขนาดไฟล์ Log อัตโนมัติ",
+    "is_mandatory":  false,
+    "app_name":  "ALCHEMIST LAUNCHER",
+    "app_tag":  "EDITION 2.0",
+    "app_icon_url":  "assets/app_icon.png",
+    "server_name":  "ALCHEMIST SERVER",
+    "server_subtitle":  "Community Launcher",
+    "window_title":  "Alchemist Minecraft",
+    "server_ip":  "-",
+    "discord_url":  "",
+    "website_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher",
+    "server_logo_url":  "assets/server_logo.png",
+    "background_image_url":  "",
+    "banner":  {
+                   "badge":  "🔥 กิจกรรมเปิดเซิร์ฟเวอร์ใหม่",
+                   "title":  "ยินดีต้อนรับสู่ ALCHEMIST NETWORK",
+                   "description":  "เซิร์ฟเวอร์มายคราฟระบบเควสต์ สงครามกิลด์ และดันเจี้ยนบอสสุดอลังการ อัปเดตม็อดให้อัตโนมัติ เล่นลื่นไหลไม่มีสะดุด",
+                   "image_url":  ""
+               },
+    "news_cards":  {
+                       "card1_title":  "📢 ข่าวสารการอัปเดตเซิร์ฟเวอร์",
+                       "card1_content":  "• เพิ่มดันเจี้ยนใหม่และบอสประจำสัปดาห์\n• ปรับปรุงความสมดุลไอเทมอาวุธระดับตำนาน\n• รองรับ Fabric และ Forge ให้เข้าเล่นได้พร้อมกัน",
+                       "card1_image":  "",
+                       "card2_title":  "🎁 สิทธิพิเศษสำหรับผู้เล่นใหม่",
+                       "card2_content":  "• พิมพ์ /starter รับชุดอุปกรณ์เริ่มต้นฟรีทันที\n• กิจกรรมคูณสอง EXP ทุกวันเสาร์-อาทิตย์\n• ติดต่อแจ้งปัญหาผ่านระบบ Ticket ใน Discord",
+                       "card2_image":  ""
+                   },
+    "maintenance":  {
+                        "enabled":  false,
+                        "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
+                    },
+    "updated_at":  "2026-12-03T04:28:39.5494987Z"
+}
