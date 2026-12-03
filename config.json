@@ -29,10 +29,10 @@
                         "enabled":  false,
                         "message":  "เซิร์ฟเวอร์กำลังปิดปรับปรุงระบบประจำสัปดาห์ กรุณารอสักครู่..."
                     },
-    "latest_version":  "2.0.9",
-    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.0.9/MyMinecraftLauncher.dll",
-    "sha256":  "dec950083019eaa5dd92a878640bea8baae6ff08b1f2a987fe4e1e85ab109bb4",
-    "changelog":  "• ระบบวิเคราะห์เกมเด้งอัตโนมัติ (Smart Crash Analyzer): แสดงชื่อปัญหาและม็อดต้องสงสัย (ภาษาอังกฤษแสดงชื่อปัญหา / ภาษาไทยแสดงชื่อปัญหาพร้อมคำอธิบายและวิธีแก้เบื้องต้น)\n• เพิ่มสวิตช์พับรันเชอร์อัตโนมัติเมื่อเกมเปิด (Auto-Minimize) และเด้งกลับมาเองเมื่อปิดเกมหรือเมื่อเกมเด้ง\n• เพิ่มสวิตช์ปรับจูน JVM (G1GC Low-Lag Flags) ช่วยลดอาการกระตุกขณะเล่น Modpack\n• เพิ่มปุ่มหยุดเกมฉุกเฉิน (Force Stop) ขณะเกมกำลังทำงาน ป้องกันการกดเปิดเกมซ้อนกัน",
+    "latest_version":  "2.1.0",
+    "download_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher/releases/download/v2.1.0/MyMinecraftLauncher.dll",
+    "sha256":  "7b7dd7a26b5073d39a3fb10e8b9106de32a18e3bd93109eadbaf1951ee950f97",
+    "changelog":  "• อัปเกรดคลัง Modrinth Store: ค้นหาและติดตั้งได้ครบทั้ง Modpacks, Mods เดี่ยว, Shaders และ Resource Packs ลงโปรไฟล์ที่ใช้งานอยู่ได้ในคลิกเดียว\n• เพิ่มแถบตัวกรองค้นหาแบบละเอียด: กรองตามเวอร์ชันเกม, Mod Loader (Fabric/Forge/NeoForge/Quilt), เรียงลำดับ และปุ่ม \u0027🎯 ตรงกับโปรไฟล์นี้\u0027\n• ระบบดาวน์โหลดม็อดเสริมที่จำเป็น (Required Dependencies เช่น Fabric API) อัตโนมัติพร้อมตรวจความสมบูรณ์ SHA-1 เมื่อลงม็อดเดี่ยว",
     "is_mandatory":  false,
-    "updated_at":  "2026-12-03T05:22:42.5393708Z"
+    "updated_at":  "2026-12-03T13:49:06.4129067Z"
 }
