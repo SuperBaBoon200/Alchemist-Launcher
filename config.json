@@ -6,9 +6,9 @@
     "server_name":  "ALCHEMIST SERVER",
     "server_subtitle":  "Community Launcher",
     "window_title":  "Alchemist Minecraft",
-    "server_ip":  "-",
+    "server_ip":  "",
     "discord_url":  "",
-    "website_url":  "https://github.com/SuperBaBoon200/Alchemist-Launcher",
+    "website_url":  "",
     "server_logo_url":  "assets/server_logo.png",
     "background_image_url":  "",
     "banner":  {
